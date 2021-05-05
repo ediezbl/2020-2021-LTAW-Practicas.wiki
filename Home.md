@@ -5,9 +5,6 @@
 * [Descripción Técnica](#Descripción Técnica)
 * [Enlaces](#Enlaces)
 * [Licencia](#Licencia)
-* Descripción Técnica
-* Enlaces 
-* Licencia
 # Breve CV
 # Descripción Técnica 
 # Enlaces
