@@ -247,7 +247,7 @@ Para hacer pruebas tenemos que realizar lo siguiente:
 1. Instalar express con el comando `npm i express`
 2. Instalar colors con el comando `npm i colors`
 3. Instalar socket.io con el comando `npm i socket.io`
-4. Ejecutar `node server.js´ y ya puedes empezar a chatear.
+4. Ejecutar `node server.js` y ya puedes empezar a chatear.
 Esta instalación es debido a que no he subido el paquete package.json al repositorio, en la siguiente práctica no será necesario, ya que crearemos este fichero se instalaran las dependencias y será mucho más facil usando solamente dos comandos que ya veremos.
 # Resultados 
 
