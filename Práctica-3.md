@@ -1,3 +1,14 @@
+# Portada 
+![](https://github.com/ediezbl/2020-2021-LTAW-Practicas/blob/main/P3/wiki/portadapractica3.JPG)
+# Indice 
+* [Introduccion](#Introduccion)
+* [Server](#Server)
+* [Public](#Public)
+* [Manual de usuario](#Manual-de-usuario)
+* [Resultados](#Resultados)
+* [Autor](#Autor)
+* [Enlaces](#Enlaces)
+* [Licencia](#Licencia)
 # Introduccion
 El objetivo de esta práctica es realizar un chat utlizando express y socket.io, que cumpla las siguientes especificaciones:
 1. Cada vez que un usuario se conecte el servidor enviara un mensaje de bienvenida que solo el vera y enviara al resto de usuarios conectados 
@@ -166,7 +177,7 @@ msg_entry.onchange = () => {
   msg_entry.value = "";
 }
 ```
-# Fichero HTML y CSS del cliente 
+## Fichero HTML y CSS del cliente 
 El fichero HTML del cliente se puede resumir en los siguientes puntos:
 1. Importar la biblioteca de socket.io
 2. Un encabezado para poner que estas en el CHAT SERVER
@@ -250,5 +261,12 @@ Para hacer pruebas tenemos que realizar lo siguiente:
 4. Ejecutar `node server.js` y ya puedes empezar a chatear.  
 Esta instalación es debido a que no he subido el paquete package.json al repositorio, en la siguiente práctica no será necesario, ya que crearemos este fichero se instalaran las dependencias y será mucho más facil usando solamente dos comandos que ya veremos.
 # Resultados 
-
+![](https://github.com/ediezbl/2020-2021-LTAW-Practicas/blob/main/P3/wiki/resultados.JPG)
+# Autor 
+[Eduardo Diez Blanco](https://github.com/ediezbl)
+# Enlaces 
+* [Universidad Rey Juan Carlos](https://www.urjc.es/)
+* [Escuela Tecnica Superior de Ingenieria de Telecomunicacion(URJC)](https://www.urjc.es/universidad/facultades/escuela-tecnica-superior-de-ingenieria-de-las-telecomunicaciones/content/etsit-escuela-tecnica-superior-de-ingenieria-de-telecomunicacion)
+# Licencia 
+![](https://raw.githubusercontent.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/master/wiki/portada/attribution-share-alike-creative-commons-license.png)
 
