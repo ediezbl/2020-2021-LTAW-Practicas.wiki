@@ -294,4 +294,449 @@ if (filename == 'barcelona.html') {
     data = content.replace('HTML_EXTRA', html_extra);
    }
 ```
+# Front-end 
+El front-end es prácticamente igual al de la práctica anterior, un html y css para la página principal, para la de los circuitos, para la página de login, para la página de procesamiento de la compra y para la página de confirmación de la compra.
+## Página principal
+La página principal consta de los siguientes puntos:
+1. Una etiqueta imagen para el logo
+2. Un enlace al login 
+3. Un formulario con /busqueda para realizar la petición AJAX
+5. Una etiqueta imagen para cada circuito 
+6. Un enlace que contiene un boton hacia todos los circuitos 
+7. Un enlace que contiene un boton para formalizar la compra 
+El código html es el siguiente:
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="tienda.css">
+    <script src="tiendaAJAX.js" defer></script>
+    <title>tienda</title>
+</head>
+<body>
+    <div class = "logo">
+        <img src="logo-f1.JPG" alt="Logo F1" width="300">
+        <a href="/login">
+            <br><p id="login">Login</p>
+        </a>
+    </div>
+    <div>
+        <form action="/busqueda" method="get">
+            <input type="text" id="caja" name="producto">
+            <input type="submit" value="buscar" id="buscar"/>
+            <p id="display1"></p>
+        </form>
+    </div>
+    <div>
+        <img src="circuito1.JPG" alt="Logo circuito 1" class="circuitos">
+        <img src="circuito2.JPG" alt="Logo circuito 2" class= "circuitos">
+        <img src="circuito3.JPG" alt="Logo circuito 3" class= "circuitos">
+    </div>
+    <div>
+        <a href="barcelona.html">
+            <br><button id = "boton1">Ver producto</button>
+        </a>
+        <a href="monza.html">
+            <br><button id = "boton2"> Ver producto</button>
+        </a>
+        <a href="monaco.html">
+            <br><button id = "boton3"> Ver producto</button>
+        </a>
+    </div>
+    <div>
+        <a href="formCompra.html">
+            <p id="finalizar">Comprar</p>
+        </a>
+    </div>
+</body>
+</html>
+```
+A este html le asociamos la siguiente hoja de estilo:
+```css
+body {
+    background-color: red;
+}
+
+.circuitos{
+    width: 300px;
+    height: 150px;
+    padding: 10px;
+    margin-top: 8%;
+    margin-left: 7%;
+  }
+  #boton1 {
+    position: absolute;
+    top: 70%;
+    left: 15%;
+    color: #ffffff;
+    background-color: #1883ba;
+    border-radius: 6px;
+    border: 2px solid #0016b0;
+  }
+  
+  #boton2 {
+    position: absolute;
+    top: 70%;
+    left: 47%;
+    color: #ffffff;
+    background-color: #1883ba;
+    border-radius: 6px;
+    border: 2px solid #0016b0;
+  }
+  
+  #boton3 {
+    position: absolute;
+    top: 70%;
+    left: 78%;
+    color: #ffffff;
+    background-color: #1883ba;
+    border-radius: 6px;
+    border: 2px solid #0016b0;
+  }
+  #login{
+    position: absolute;
+    top: 10%;
+    left: 90%;
+    color: blue;
+  }
+
+  #finalizar{
+    text-align: center;
+    color: blue;
+  }
+
+  #caja {
+    position: absolute;
+    top: 12%;
+    left: 43%;
+    color: #ffffff;
+    background-color: yellowgreen;
+    
+  }
+
+  #buscar {
+    position: absolute;
+    top: 12%;
+    left: 59%;
+    color: #ffffff;
+    background-color: #1883ba;
+    border-radius: 6px;
+    border: 2px solid #0016b0;
+  }
+
+  #display1{
+    text-align: center;
+    color: yellowgreen;
+  }
+```
+## Circuitos 
+El html de los circuitos también es similar a los visto en la práctica anterior, como en el caso de [Descripcion de productos en la base de datos](Descripcion-de-productos-en-la-base-de-datos) solo explicaré el circuito de Barcelona ya que el resto se hacen exactamente igual y consta de los siguientes puntos:
+1. Una etiqueta imagen para añadir el logo 
+2. Una tabla en la que a la izquierda va a estar la imagen del producto y a la derecha el html extra que posteriormente se reemplazará gracias al caso que hemos visto en [Descripcion de productos en la base de datos](Descripcion-de-productos-en-la-base-de-datos)
+3. Un enlace que contiene un boton para añadir al carrito
+4. Un enlace con un boton para volver a la página principal
+El código html es el siguiente:
+```html 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="barcelona.css">
+    <title>tienda</title>
+</head>
+<body>
+    <div class = "logo">
+        <img src="logo-f1.JPG" alt="Logo F1" width="300">
+    </div>
+    <div>
+        <table>
+            <tr>
+                <th>
+                    <img src="circuito1.JPG" alt="Logo circuito 1" id ="imagen1"></th>
+                <th>
+                    <p>HTML_EXTRA<p>
+                </th>
+            </tr>
+        </table>
+    <div>
+        <a href="tienda.html">
+            <br><button id = "boton1">Pagina Principal</button>
+        </a>
+    </div>
+    <div>
+        <a href="/barcelona">
+            <br><button id = "carrito">Añadir al carrito</button>
+        </a>
+    </div>
+</body>
+</html>
+```
+A este html le asociamos la siguiente hoja de estilo:
+```css
+body {
+    background-color: red;
+}
+
+#imagen1 {
+    text-align: center;
+    width: 480px;
+    height: 250px;
+    padding: 10px;
+    margin-left: 20%;
+}
+
+#boton1 {
+    position: absolute;
+    top: 70%;
+    left: 46%;
+    color: #ffffff;
+    background-color: #1883ba;
+    border-radius: 6px;
+    border: 2px solid #0016b0;
+  }
+  
+  p {
+    color: yellowgreen;
+    font-size: 189%;
+    margin-left: 10%;
+    margin-right: 10%;
+}
+
+#carrito {
+    position: absolute;
+    top: 70%;
+    left: 60%;
+    color: #ffffff;
+    background-color: #1883ba;
+    border-radius: 6px;
+    border: 2px solid #0016b0;
+}
+```
+# Formulario de Login 
+El formulario de login consta de los siguientes puntos:
+1. Una etiqueta imagen para el logo
+2. Un encabezado con un texto para que el usuario sepa lo que tiene que hacer
+3. Un formulario con url de procesamiento el fichero tienda.html y con un campo input para poder introducir los datos 
+El código html es el siguiente:
+```html
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="login.css">
+    <title>Formulario</title>
+</head>
+<body>
+    <div>
+        <img src="logo-f1.JPG" alt="Logo F1" width="300">
+    </div>
+    <div>
+        <h1 id= "Bienvenida">Inicia sesion para comprar tus entradas</h1>
+    </div>
+    <div>
+        <form action="/tienda.html" method="get">
+            <p id="username">Nombre:</p>
+            <input type="text" name="nombre" id="barra"/>
+            <p></p>
+            <input type="submit" value="Enviar" id="boton"/>
+        </form>
+    </div>
+</body>
+</html>
+```
+A este código html le asociamos la siguiente hoja de estilo:
+```css
+body {
+    background-color: red;
+}
+
+#username {
+    position: absolute;
+    top: 40%;
+    left: 45%;
+    color: yellowgreen;
+    font-size: 189%;
+}
+
+#Bienvenida {
+    text-align: center;
+    color: yellowgreen;
+    font-size: 189%;
+}
+
+#barra {
+    position: absolute;
+    top: 50%;
+    left: 43%;
+    color: #ffffff;
+    background-color: yellowgreen;
+}
+
+#boton {
+    position: absolute;
+    top: 55%;
+    left: 52%;
+    color: #ffffff;
+    background-color: #1883ba;
+    border-radius: 6px;
+    border: 2px solid #0016b0;
+}
+```
+## Formulario de Compra 
+El html del formulario de compra esta formado por los siguientes puntos:
+1. Una imagen asociada al logo
+2. Un encabezado que contiene un texto que luego se rellenara en el punto de [Procesamiento de la compra en el Server](Procesamiento-de-la-compra-en-el-Server)
+3. Un formulario con url de procesamiento confirmacionCompra.html y con varios campos input para poder introducir los datos que se necesiten para formalizar la compra.
+Este es el código html asociado a los 3 puntos comentados anteriormente:
+```html
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="form.css">
+    <title>Formulario</title>
+</head>
+<body>
+    <div>
+        <img src="logo-f1.JPG" alt="Logo F1" width="300">
+    </div>
+    <div>
+        <h1 class="texto">Productos: HTML_EXTRA</h1>
+    </div>
+    <div>
+        <h1 class= "texto">Rellena con tus datos para formalizar tu compra</h1>
+    </div>
+    <form action="/confirmacionCompra.html" method="get">
+        <p id="direccion">Direccion:</p>
+        <input type="text" name="direccion" id="barra1"/>
+        <p></p>
+        <p id="tarjeta">Tarjeta: </p>
+        <input type="text" name="tarjeta" id="barra2"/>
+        <p></p>
+        <input type="submit" value="Enviar" id="boton"/>
+    </form>
+</body>
+</html>
+```
+A este código html le asociamos la siguiente hoja de estilo:
+```css
+body {
+    background-color: red;
+}
+
+.texto{
+    text-align: center;
+    color: yellowgreen;
+}
+
+#direccion {
+    position: absolute;
+    top: 40%;
+    left: 45%;
+    color: yellowgreen;
+    font-size: 189%;
+}
+
+#barra1 {
+    position: absolute;
+    top: 50%;
+    left: 43%;
+    color: #ffffff;
+    background-color: yellowgreen;
+}
+
+#tarjeta {
+    position: absolute;
+    top: 50%;
+    left: 46%;
+    color: yellowgreen;
+    font-size: 189%;
+}
+
+#barra2 {
+    position: absolute;
+    top: 60%;
+    left: 43%;
+    color: #ffffff;
+    background-color: yellowgreen;
+}
+
+#boton {
+    position: absolute;
+    top: 65%;
+    left: 52%;
+    color: #ffffff;
+    background-color: #1883ba;
+    border-radius: 6px;
+    border: 2px solid #0016b0;
+}
+```
+## Confirmacion de compra 
+El html de confirmacion de compra se puede resumir en los siguientes puntos:
+1. Una imagen para el logo 
+2. Un par de encabezados para que el usuario vea que la compra se ha finalizado 
+3. Un enlace que contiene un boton para poder volver a la pagina principal
+El código html es el siguiente:
+```html
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="confirmacionCompra.css">
+    <title>Formulario</title>
+</head>
+<body>
+    <div>
+        <img src="logo-f1.JPG" alt="Logo F1" width="300">
+    </div>
+    <div>
+        <h1 class="texto">Muchas gracias por haber comprado entradas para los circuitos.
+        <h1 class='texto'> Espero y deseo que disfrutes de la experiencia</h1>
+    </div>
+    <div>
+        <a href="tienda.html">
+            <br><button id = "boton1">Pagina Principal</button>
+        </a>
+    </div>
+</body>
+</html>
+```
+A este html le asociamos la siguiente hoja de estilo:
+```css
+body {
+    background-color: red;
+}
+.texto {
+    text-align: center;
+    color: yellowgreen;
+}
+
+#boton1 {
+    position: absolute;
+    top: 50%;
+    left: 46%;
+    color: #ffffff;
+    background-color: #1883ba;
+    border-radius: 6px;
+    border: 2px solid #0016b0;
+}
+```
+# Manual de usuario
+Antes y despues de programar, es necesario practicar, para ello, te voy a explicar que tienes que hacer para ver que funcione, recuerda también que yo he hecho la tienda sobre fórmula 1 porque es lo que a mi me gusta pero tu puedes hacer la tienda como quieras y sobre lo que quieras, eres libre de elegir el tema con el que te sientas mas comodo.
+Se puede resumir en los siguientes puntos:
+1. [Instala node](https://nodejs.org/en/)
+2. Abre un terminal en la carpeta en la que estes realizando las practicas y ejecuta el siguiente comando `node tienda.js`
+# Resultados
+
 
