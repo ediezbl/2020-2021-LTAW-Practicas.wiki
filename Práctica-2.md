@@ -1,3 +1,24 @@
+# Portada
+![](https://github.com/ediezbl/2020-2021-LTAW-Practicas/blob/main/P2/wiki/portadapractica2.JPG)
+# Indice
+* [Introduccion](#Introduccion)
+* [Server](#Server)
+     * [Login en el server](#Login-en-el-server)
+     * [Carrito de la compra en el server](#Carrito-de-la-compra-en-el-server)
+     * [Procesamiento de la compra en el server](#Procesamiento-de-la-compra-en-el-server)
+     * [Busqueda con autocompletado en el server](#Busqueda-con-autocompletado-en-el-server)
+     * [Descripcion de productos desde la base de datos](#Descripcion-de-productos-desde-la-base-de-datos)
+* [Paginas HTML y CSS](#Paginas-HTML-y-CSS)
+     * [Pagina Principal](#Pagina-Principal)
+     * [Circuitos](#Circuitos)
+     * [Formulario de Login](#Formulario-de-Login)
+     * [Formulario de Compra](#Formulario-de-Compra)
+     * [Confirmacion de Compra](#Confirmacion-de-Compra)
+* [Manual de Usuario](#Manual-de-Usuario)
+* [Resultados](#Resultados)
+* [Autor](#Autor)
+* [Enlaces](#Enlaces)
+* [Licencia](#Licencia)
 # Introduccion 
 Esta práctica es una extension de la anterior que en este caso tiene que cumplir las siguientes especificaciones
 ## Base de datos 
@@ -17,7 +38,7 @@ Implementaremos un carrito donde se añadiran los productos que vamos a comprar,
 Cuando el usuario haya introducido ya los productos en el carrito pinchara en finalizar compra esto lo que va a hacer es mostrar una pagina donde se muestre el contenido del carrito y un formulario que pida la direccion de envio y el numero de la tarjeta, despues la tienda confirmara el pedido y guardara los datos introducidos en la base de datos.
 ## Busqueda con autocompletado
 Implementaremos una caja de búsqueda donde al escribir tres caracteres aparecera un menú desplegable con las opciones. Al pinchar en el boton de enviar la tienda te enviara directamente a la pagina del producto que estabas buscando.
-Tiene muchas cosas que hacer, pero mi intencion es explicar paso a paso como se van consiguiendo todas las especificaciones, no hay que preocuparse si es largo leelo detenidamente, replica los pasos que digo y tendraás una tienda básica un poco más avanzada que la anterior en la que ya podras realizar compras, registrarte, etc...
+Tiene muchas cosas que hacer, pero mi intencion es explicar paso a paso como se van consiguiendo todas las especificaciones, no hay que preocuparse si es largo leelo detenidamente, replica los pasos que digo y tendrás una tienda básica un poco más avanzada que la anterior en la que ya podras realizar compras, registrarte, etc...
 
 # Server 
 Aqui explicaré paso a paso las especificaciones comentadas en [Introduccion](#Introduccion)
@@ -294,7 +315,7 @@ if (filename == 'barcelona.html') {
     data = content.replace('HTML_EXTRA', html_extra);
    }
 ```
-# Front-end 
+# Paginas HTML y css 
 El front-end es prácticamente igual al de la práctica anterior, un html y css para la página principal, para la de los circuitos, para la página de login, para la página de procesamiento de la compra y para la página de confirmación de la compra.
 ## Página principal
 La página principal consta de los siguientes puntos:
@@ -738,5 +759,23 @@ Se puede resumir en los siguientes puntos:
 1. [Instala node](https://nodejs.org/en/)
 2. Abre un terminal en la carpeta en la que estes realizando las practicas y ejecuta el siguiente comando `node tienda.js`
 # Resultados
+## Pagina principal 
+![](https://github.com/ediezbl/2020-2021-LTAW-Practicas/blob/main/P2/wiki/paginaprincipal.JPG)
+## Pagina de Login 
+![](https://github.com/ediezbl/2020-2021-LTAW-Practicas/blob/main/P2/wiki/paginadelogin.JPG)
+## Circuito de Barcelona
+Solamente voy a colocar el circuito de Barcelona ya que todas las paginas de los circuitos son exactamente iguales
+![](https://github.com/ediezbl/2020-2021-LTAW-Practicas/blob/main/P2/wiki/barcelona.JPG)
+## Pagina de Compra 
+![](https://github.com/ediezbl/2020-2021-LTAW-Practicas/blob/main/P2/wiki/formulariocompra.JPG)
+## Pagina de confirmación de compra 
+![](https://github.com/ediezbl/2020-2021-LTAW-Practicas/blob/main/P2/wiki/confirmacioncompra.JPG)
+# Autor 
+[Eduardo Diez Blanco](https://github.com/ediezbl)
+# Enlaces 
+* [Universidad Rey Juan Carlos](https://www.urjc.es/)
+* [Escuela Tecnica Superior de Ingenieria de Telecomunicacion(URJC)](https://www.urjc.es/universidad/facultades/escuela-tecnica-superior-de-ingenieria-de-las-telecomunicaciones/content/etsit-escuela-tecnica-superior-de-ingenieria-de-telecomunicacion)
+# Licencia 
+![](https://raw.githubusercontent.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/master/wiki/portada/attribution-share-alike-creative-commons-license.png)
 
 
