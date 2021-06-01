@@ -54,10 +54,11 @@ En la lectura de archivos con el módulo fs del final del código si no ha ocurr
 2. Obtenemos el nombre del usuario esto lo hacemos leyendo la cookie user
 3. Si el usuario existe, reemplazamos el enlace login por el nombre del usuario, y escribimos el nombre del usuario en la base de datos 
 4. Si el usuario no existe, es decir, no hay una cookie, entonces es posible que el usuario haya hecho login por primer vez entonces hacemos lo siguiente:
-       * Si la variable user_name que hemos utilizado en el caso anterior en el case de tienda.html no es nula, entonces es que el usuario se acaba de 
-        registrar por lo que reemplazamos el enlace de login por el nombre del usuario 
-       * Si esto no es asi, entonces es que es un usuario que no se encuentra en la base de datos, entonces lo que hacemos es dejar el enlace de login y 
-         no dejar al usuario finalizar la compra.
+
+            * Si la variable user_name que hemos utilizado en el caso anterior en el case de tienda.html no es nula, entonces es que el usuario se acaba 
+              de registrar por lo que reemplazamos el enlace de login por el nombre del usuario 
+             * Si esto no es asi, entonces es que es un usuario que no se encuentra en la base de datos, entonces lo que hacemos es dejar el enlace de 
+              login y no dejar al usuario finalizar la compra.
 Este es el código asociado a los cuatro puntos comentados anteriormente:
 ```javascript
  if (filename == 'tienda.html') {
