@@ -1,5 +1,23 @@
 # Portada 
 ![](https://github.com/ediezbl/2020-2021-LTAW-Practicas/blob/main/P1/wiki/portadapractica1.JPG)
+# Indice 
+* [Introduccion](#Introduccion)
+     * [Back-end](#Back-end)
+     * [Front-end](#Front-end)
+* [Server](#Server)
+     * [Importar los modulos necesarios y definicion del puerto](Importar-los-módulos-necesarios-y-definición-del-puerto)
+     * [Explicacion paso a paso del codigo del server](Explicacion-paso-a-paso-del-código-del-server)
+* [Front-end](#Front-end)
+     * [Página Principal](#Página-Principal)
+     * [Circuitos](#Circuitos)
+* [Manual de usuario](#Manual-de-usuario)
+* [Resultados finales](#Resultados-finales)
+     * [Circuito de Barcelona](#Circuito-de-Barcelona)
+     * [Circuito de Monza](#Circuito-de-Monza)
+     * [Circuito de Monaco](#Circuito-de-Monaco)
+* [Autor](#Autor)
+* [Enlaces](#Enlaces)
+* [Licencia](#Licencia)
 # Introduccion
 Bienvenidos a la práctica 1 de la asignatura LTAW, en ella crearemos un servidor básico en node.js que sea capaz de cumplir con especificaciones que explicare en los siguientes apartados:
 ## Back-end
@@ -196,7 +214,7 @@ body {
 En este caso en concreto, solo explicaré el html y css de uno de los circuitos ya que el resto son exactamente iguales.
 El html de los circuitos puede resumirse en los siguientes puntos:
 1. Una etiqueta imagen para el logo 
-2. Una tabla, donde a la izquierda se muestra la imagen del circuito y a la derecha se muestra una breve descripcion del mismo 
+2. Una tabla, donde a la izquierda se muestra la imagen del circuito y a la derecha se muestra una breve descripcion del mismo y un enlace para volver a la pagina principal
 Este es el código html correspondiente a los dos puntos comentados anteriormente:
 ```html 
 <!DOCTYPE html>
@@ -278,3 +296,17 @@ Listo ya puedes empezar a navegar por la página web
 # Resultados finales 
 En esta parte voy a mostrar los resultados obtenidos cuando despues de haber seguido los pasos mostrados en [Manual de usuario](#Manual-de-usuario)
 ## Página principal
+![](https://github.com/ediezbl/2020-2021-LTAW-Practicas/blob/main/P1/wiki/paginaprincipal.JPG)
+## Circuito de Barcelona 
+![](https://github.com/ediezbl/2020-2021-LTAW-Practicas/blob/main/P1/wiki/barcelona.JPG)
+## Circuito de Monza 
+![](https://github.com/ediezbl/2020-2021-LTAW-Practicas/blob/main/P1/wiki/monza.JPG)
+## Circuito de Mónaco 
+![](https://github.com/ediezbl/2020-2021-LTAW-Practicas/blob/main/P1/wiki/monaco.JPG)
+# Autor 
+[Eduardo Diez Blanco](https://github.com/ediezbl)
+# Enlaces 
+* [Universidad Rey Juan Carlos](https://www.urjc.es/)
+* [Escuela Técnica Superior de Ingenieria de telecomunicaciones(URJC)](https://www.urjc.es/universidad/facultades/escuela-tecnica-superior-de-ingenieria-de-las-telecomunicaciones/content/etsit-escuela-tecnica-superior-de-ingenieria-de-telecomunicacion)
+# Licencia 
+![](https://raw.githubusercontent.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/master/wiki/portada/attribution-share-alike-creative-commons-license.png)
