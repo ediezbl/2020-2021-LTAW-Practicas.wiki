@@ -1,3 +1,16 @@
+# Portada 
+![](https://github.com/ediezbl/2020-2021-LTAW-Practicas/blob/main/P4/wiki/portadapractica4.JPG)
+# Indice 
+* [Introduccion](#Introduccion)
+* [Obtener la version de Node, Chrome y electron](#Obtener-la-version-de-Node,-Chrome-y-Electron)
+* [URL a la que se tienen que conectar los clientes para chatear](#URL-a-la-que-se-tienen-que-conectar-los-clientes-para-chatear)
+* [Mostrar los mensajes que llegan desde el servidor](#Mostrar-los-mensajes-que-llegan-desde-el-servidor)
+* [Mostrar el numero de clientes activos](#Mostrar-el-numero-de-clientes-activos)
+* [Mensaje de prueba a todos los clientes conectados](#Mensaje-de-prueba-a-todos-los-clientes-conectados)
+* [Manual de usuario](#Manual-de-usuario)
+* [Autor](#Autor)
+* [Enlaces](#Enlaces)
+* [Licencia](#Licencia)
 # Introduccion 
 El objetivo de esta practica es convertir el servidor de chat hecho en la practica 3 y convertirlo en una aplicacion nativa utilizando electron, la aplicacion debera mostrar la siguiente informacion:
 1. Version de Node 
